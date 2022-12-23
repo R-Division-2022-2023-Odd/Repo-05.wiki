@@ -38,6 +38,6 @@ TEAM NUMBER-5 |   |   |   |   |  
 
 
 
-Problem Definition
+Problem Definition:
 Design a semiautomatic device which acts as a interactive toy for kids above the age of 5 years. The machine should be able to interact with kids, help them improve their motor skills and help them learn new things by accessing the new information. The buget for making this machine should not exceed 3000 rupees. The height of the machine should not be more than 30cm.it should not be heavy(the lighter the better).The machine should be portable and user friendly.it should have indications for oning and offing of the device. The movement of the machine should be remote controlled. It should not be hazardous to kids and should be hygienic to use. It should  store small items and should have two compartments. It should play music. There should be no lose of item during transportation of items. The machine should pair with mobile phone and connect to wifi and Bluetooth. The control system should be easy to use with less complicated operating options. It should access to google assistant and follow the commands given to it. It should store and transport small items like tablets and chocolates. Should be made of stiff and durable material.  Not more than 4 motors to be used to make the device.it should operate in the range of 50meters. The toy should be visually appealing to kids.it should entertain the kids and perform multiple tasks. 
 
