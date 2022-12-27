@@ -769,7 +769,7 @@ SNo | Project Name | Electrical   Components | Mechanical   components | Mechani
 1 | Ardunio human   following robot | Arundio UNO,   Ultrasonic sensor, infrared sensor, 18650 Li-on battery, male and female   jumper wires, DC power switch | Motor driver   shield,wheels,TTgear motor, Servo motor, 18650 battery holder, acrylic sheet | Movemt (forword,   backword, rotation) | https://youtu.be/yAV5aZ0unag
 2 | Wifi talking   robot | Node MCU esp8266,   BT kit, speakers, battery, sun board sheet, jumper wires,3.7v battery 18650 | Motor driver,gear   motor,wheels | Movement, Interaction,   indication, storage, transportation | https://youtu.be/-rHo0PzCPlI
 3 | Ardunio obstacle    avoiding bot | Ardunio UNO, micro   servo, ultrasonic sensor module , battery,  ribbon cable | Wheels, L293D   motor driver shield, socket head screws, header pins | Movement,   sensors | https://youtu.be/nUas-A0THDo
-4 | 2 wheel   obstacle avoiding robotic car | ardunio UNO,   rechargable battery, UTSOURCE electronic parts, sparkfun ultrasonic sensor,   breadboard, jumper wires | Motor drivers   L298 | Movement,  sensors | https://create.arduino.cc/projecthub/ashshaks/2-wheel-obstacle-avoiding-robotic-car-680e53
+4 | 2 wheel   obstacle avoiding robotic car | ardunio UNO,   rechargable battery, UTSOURCE electronic parts, sparkfun ultrasonic sensor,   breadboard, jumper wires | Motor drivers   L298 | Movement,  sensors | https://youtu.be/FO0P5mXtNtc
 
 
 
