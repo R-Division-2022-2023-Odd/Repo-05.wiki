@@ -1806,6 +1806,11 @@ style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp
 </span></span></span><![endif]><b><span style='font-size:16.0pt;line-height:
 107%'>Design 4: Two Wheel Obstacle Avoiding Robotic Car; <o:p></o:p></span></b></p>
 
+
+•	Conclusion:
+- There for we select  Design 2 (Wi-Fi  Talking Robot);
+
+
 <!--EndFragment-->
 </body>
 
