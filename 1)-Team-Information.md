@@ -793,3 +793,10 @@ S no | Name | SRN Number | Roll no | Email ID
 </html>
 
 
+
+Introduction
+teamwork is the secrete that makes common people achieve uncommon results. as this quote our team tends to learn,explore and innovate new ideas in or journey of engineering exploration to achieve the best moble to satisfy our need statement. we work with sincerity and discipline in order to reach our desired goal with full efficiency. We also coordinate, excuete and express our thoughts freely and accept all ideas to think about and come up with the best plan.Our need statement is to design a interactive toy for kids. We plan to work hard and create the best design by the end of this course.    
+
+
+
+
