@@ -20,14 +20,13 @@ TEAM NUMBER-5 |   |   |   |   |  
 11 | toy should be interactive? | Yes |   | Yes |   |  
 12 | Should provide transportaion of small things | Yes |   | Yes |   |  
 13 | what should be the number of compartsment? | 2 compartsment |   |   | Yes |  
-14 | How many motors should it consists? | 4 motors |   |   | Yes |  
-15 | four motors are used to perform which function? | movement |   | Yes |   |  
-16 | toy should connect for which access | google |   | Yes |   |  
-17 | What kind of materials are used? | strong materials should be used | Yes |   |   |  
-18 | toy should pair with mobile? | yes |   | Yes |   |  
-19 | It is used for which purpose | Help kids to learn about various things | Yes |   |   |  
-20 | it should improve which skill of the kid? | Motor skill | Yes |   |   |  
-21 | toy should entertain the kid? | yes | Yes |   |   |  
+ 14 | four motors are used to perform which function? | movement |   | Yes |   |  
+15| toy should connect for which access | google |   | Yes |   |  
+16 | What kind of materials are used? | strong materials should be used | Yes |   |   |  
+17 | toy should pair with mobile? | yes |   | Yes |   |  
+18 | It is used for which purpose | Help kids to learn about various things | Yes |   |   |    
+19 | it should improve which skill of the kid? | Motor skill | Yes |   |   |  
+20 | toy should entertain the kid? | yes | Yes |   |   |  
   |   |   |   |   |   |  
 
 <!--EndFragment-->
