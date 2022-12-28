@@ -1,4 +1,3 @@
-**4.1**
 
 
 
@@ -17,6 +16,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/user/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
 <!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
+  <o:RelyOnVML/>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
 </xml><![endif]-->
@@ -735,6 +735,28 @@ div.WordSection1
 	mso-bidi-font-family:"Times New Roman";
 	mso-bidi-theme-font:minor-bidi;
 	mso-fareast-language:EN-US;}
+table.MsoTableGrid
+	{mso-style-name:"Table Grid";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-priority:39;
+	mso-style-unhide:no;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-pagination:widow-orphan;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	mso-ascii-font-family:Calibri;
+	mso-ascii-theme-font:minor-latin;
+	mso-hansi-font-family:Calibri;
+	mso-hansi-theme-font:minor-latin;
+	mso-bidi-font-family:"Times New Roman";
+	mso-bidi-theme-font:minor-bidi;
+	mso-fareast-language:EN-US;}
 </style>
 <![endif]-->
 </head>
@@ -744,29 +766,19 @@ div.WordSection1
 
 
 
-TEAM Number -5 |  
--- | --
- 
-  |   |   |  
-Activity 1 |   |  
-TEAM5 | Functions from User Perspective | Functions from Designer perspective |  
-1 | indications | On and off using switch and screen display |  
-2 | movement | Using motor and wheels and should be controlled be remote controlled   using Bluetooth |  
-3 | intraction | With the help of google assisantance by connecting to wifi |  
-4 | commanding | Command is received on phone and output is through the device speakers |  
-5 | storage | Compartments to fit on the device and store items with no lose of   items |  
+Sl no | Functions from user perspective | Functions from designer perspective
+-- | -- | --
+1 | Indication | On and off   using switch and screen display.
+2 | movement | It can be   achieved by motor and wheels by connecting to Wi-Fi
+3 | Interaction | With the   help of google assistance this is achieved by Bluetooth
+4 | commanding | Command is   received on phone and output is through the device speaker
+5 | storage | Compartments   is mounted on the device which stores items without any loss of items
 
 
+
+<p class=MsoNormal><b><o:p>&nbsp;</o:p></b></p>
 
 <!--EndFragment-->
 </body>
 
 </html>
-
-
-
-
-
-
-
-
