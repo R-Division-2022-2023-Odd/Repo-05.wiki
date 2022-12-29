@@ -6,7 +6,8 @@
 
 Selected Design
 Wi-Fi Talking Robot
-![1672324494213](https://user-images.githubusercontent.com/120176673/209968907-23c4e9ee-0b09-401d-8e52-4c0edf5d833c.jpg)
+![1](https://user-images.githubusercontent.com/120176700/210007537-039db460-8880-4bd5-a1ee-0b1b6f094244.jpg)
+
 
 
 
