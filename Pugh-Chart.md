@@ -642,19 +642,12 @@ href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;
 	mso-font-charset:0;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
-	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+	mso-font-signature:3 0 0 0 1 0;}
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
@@ -671,97 +664,6 @@ href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 	margin-right:0in;
 	margin-bottom:8.0pt;
 	margin-left:0in;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:8.0pt;
-	margin-left:.5in;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.5in;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.5in;
-	mso-add-space:auto;
-	line-height:107%;
-	mso-pagination:widow-orphan;
-	font-size:11.0pt;
-	font-family:"Calibri",sans-serif;
-	mso-ascii-font-family:Calibri;
-	mso-ascii-theme-font:minor-latin;
-	mso-fareast-font-family:Calibri;
-	mso-fareast-theme-font:minor-latin;
-	mso-hansi-font-family:Calibri;
-	mso-hansi-theme-font:minor-latin;
-	mso-bidi-font-family:"Times New Roman";
-	mso-bidi-theme-font:minor-bidi;
-	mso-fareast-language:EN-US;}
-p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
-	{mso-style-priority:34;
-	mso-style-unhide:no;
-	mso-style-qformat:yes;
-	mso-style-type:export-only;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:8.0pt;
-	margin-left:.5in;
-	mso-add-space:auto;
 	line-height:107%;
 	mso-pagination:widow-orphan;
 	font-size:11.0pt;
@@ -793,85 +695,13 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
-	{size:595.3pt 841.9pt;
+	{size:8.5in 11.0in;
 	margin:1.0in 1.0in 1.0in 1.0in;
 	mso-header-margin:.5in;
 	mso-footer-margin:.5in;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
- /* List Definitions */
- @list l0
-	{mso-list-id:1175849342;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-179407844 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
-@list l0:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Symbol;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:"Courier New";}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-.25in;
-	font-family:Wingdings;}
-ol
-	{margin-bottom:0in;}
-ul
-	{margin-bottom:0in;}
 -->
 </style>
 <!--[if gte mso 10]>
@@ -959,16 +789,19 @@ table.MsoTableGridLight
 <body lang=EN-IN style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
 
+<div align=center>
+
 
 
 Objective | Weight
 -- | --
-Safety | 9
-Ease of use | 8
-Portability | 7
-Use of standard parts | 5
-Cost | 6
-
+Visually appealing | 7
+Ease of use | 5
+Portability | 6
+Use of standard   parts | 3
+Transportation | 8
+Communication | 9
+Cost | 4
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -1619,7 +1452,7 @@ href="file:///C:/Users/Dell/AppData/Local/Temp/msohtmlclip1/01/clip_colorschemem
 	mso-font-charset:0;
 	mso-generic-font-family:roman;
 	mso-font-pitch:variable;
-	mso-font-signature:-536869121 1107305727 33554432 0 415 0;}
+	mso-font-signature:3 0 0 0 1 0;}
 @font-face
 	{font-family:Calibri;
 	panose-1:2 15 5 2 2 2 4 3 2 4;
@@ -1739,6 +1572,9 @@ table.MsoTableGridLight
 <body lang=EN-IN style='tab-interval:.5in;word-wrap:break-word'>
 <!--StartFragment-->
 
+<p class=MsoNormal align=center style='text-align:center'><b><span
+style='font-size:16.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></b></p>
+
 <div style='mso-element:para-border-div;border:solid windowtext 1.0pt;
 mso-border-alt:solid windowtext .5pt;padding:1.0pt 4.0pt 1.0pt 4.0pt'>
 
@@ -1758,12 +1594,30 @@ style='font-size:16.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></b></p>
 
 Design Objective | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Safety | 9 | - | ++ | Datum | +
-Ease of use | 8 | + | ++ | Datum | --
-Portability | 7 | ++ | + | Datum | --
-Use of standard   parts | 5 | 0 | + | Datum | -
-Cost | 6 | 0 | ++ | Datum | +
-Score (+) |   | 22 | 58 | 0 | 15
+Visually appealing | 7 | Datum | ++ | -- | --
+Ease of use | 5 | Datum | ++ | - | -
+Portability | 6 | Datum | + | 0 | --
+Use of standard   parts | 3 | Datum | - | ++ | +
+Transportation | 8 | Datum | ++ | + | --
+Interaction | 9 | Datum | ++ | -- | 0
+Cost | 4 | Datum | 0 | 0 | --
+Score (+) |   | 0 | 64 | 14 | 3
+Score (-) |   | 0 | 3 | 37 | 55
+Total |   | 0 | 61 | -23 | -52
+
+•	Design 1: 
+![image](https://user-images.githubusercontent.com/120176700/209996511-2195c3a5-5d31-4e13-a423-df27a6df9e9e.png)
+
+•	Design2 : (Wi-Fi  Talking Robot)
+![image](https://user-images.githubusercontent.com/120176700/209996569-7e5e5b39-7168-4e98-9b99-ef4f52e81e54.png)
+
+
+•	Design 3: 
+![image](https://user-images.githubusercontent.com/120176700/209996605-a0408139-4e38-4e24-8a67-c93add38e005.png)
+
+
+•	Design 4: 
+![image](https://user-images.githubusercontent.com/120176700/209996621-ec5d9baa-d590-40ba-8d58-c72667be3597.png)
 
 
 
@@ -1772,43 +1626,6 @@ Score (+) |   | 22 | 58 | 0 | 15
 
 </html>
 
-
-<p class=MsoNormal><span style='font-size:16.0pt;line-height:107%'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='font-size:16.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b><span style='font-size:16.0pt;line-height:
-107%'>Design 1: Ardunio<span style='mso-spacerun:yes'>  </span>Human Following
-Robot;<o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='font-size:16.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b><span style='font-size:16.0pt;line-height:
-107%'>Design2: Wi-Fi <span style='mso-spacerun:yes'> </span>Talking Robot;<o:p></o:p></span></b></p>
-
-
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='font-size:16.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b><span style='font-size:16.0pt;line-height:
-107%'>Design 3: Ardunio Obstacle Avoiding Bot;<o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='font-size:16.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;mso-bidi-font-weight:bold'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b><span style='font-size:16.0pt;line-height:
-107%'>Design 4: Two Wheel Obstacle Avoiding Robotic Car; <o:p></o:p></span></b></p>
-
-
-•	Conclusion:
-- There for we select  Design 2 (Wi-Fi  Talking Robot);
 
 
 <!--EndFragment-->
