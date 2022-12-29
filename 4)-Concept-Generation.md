@@ -1,3 +1,32 @@
+**Establising Functions**
+Functions----
+1)movement and transportation
+2)storage
+3)interaction with kids
+4)entertain kids
+5)help them learn new things by accessing to google 
+6)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
