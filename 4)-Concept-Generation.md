@@ -1,11 +1,15 @@
-**Establising Functions**
+
+**Establishing Functions**
 Functions----
 1)movement and transportation
 2)storage
 3)interaction with kids
 4)entertain kids
 5)help them learn new things by accessing to google 
-6)
+6)indication(on/off)
+7)accepting command
+8)producing output through speakers
+
 
 
 
