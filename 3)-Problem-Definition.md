@@ -813,7 +813,7 @@ S no | Objectives
 2 | Portable
 3 | Entertain kids
 4 | Interact with   kids
-5 | Help them to   learn various things
+5 | help them learn about various things 
 6 | Visually appealing
 7 | User friendly
 
@@ -2407,13 +2407,11 @@ range of 50 meters.<o:p></o:p></p>
 S no | Functions
 -- | --
 1 | Play music
-2 | Connect to Bluetooth   and Wi-Fi
-3 | Pair with   mobile
-4 | Access to   google
-5 | Indication   (on/off)
-6 | Remote control
-7 | Movement
-8 | Mechanical  opening of compartment
+2 | accept command (by connecting to blutooth)
+3 | give output by speakers
+4 | Indication   (on/off)
+5 | Movement
+6 | Mechanical  opening of compartment
 
 
 
@@ -2436,7 +2434,7 @@ of 50 meters. It should play music to entertain kids. Connect to Bluetooth and W
 It can pair with mobile phone. The machine can <span
 style='mso-spacerun:yes'> </span>access to google. It can <span
 style='mso-spacerun:yes'> </span>indicate on and off bi colour LED . The movement
-of the machine can be remote controlled through mobile. The machine has
+of the machine can be remote controlled through mobile.The input is recieved by voice command through phone (which is connected to bluetooth).The output is given through speakers. The machine has
 mechanical opening of compartment.<o:p></o:p></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
