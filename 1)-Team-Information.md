@@ -795,7 +795,7 @@ S no | Name | SRN Number | Roll no | Email ID
 
 
 **Introduction**------>
-Teamwork is the secrete that makes common people achieve uncommon results. as this quote our team tends to learn,explore and innovate new ideas in our journey of engineering exploration to achieve the best moble to satisfy our need statement. we work with sincerity and discipline in order to reach our desired goal with full efficiency. We also coordinate, excuete and express our thoughts freely and accept all ideas to think about and come up with the best plan. We plan to work hard and create the best design by the end of this course.We aim to design a interactive toy.The main function of the model is to interact with kids. in our course of designing this model we will develop all the skils of working in a team and will try our best to perform with full efficiency as a team member without just thinking ourselves to be individuls.     
+Teamwork is the secrete that makes common people achieve uncommon results. As this quote our team tends to learn,explore and innovate new ideas in our journey of engineering exploration to achieve the best moble to satisfy our need statement. we work with sincerity and discipline in order to reach our desired goal with full efficiency. We also coordinate, execute and express our thoughts freely and accept all ideas to think about and come up with the best plan. We plan to work hard and create the best design by the end of this course.We aim to design a interactive toy.The main function of the model is to interact with kids. in our course of designing this model we will develop all the skils of working in a team and will try our best to perform with full efficiency as a team member without just thinking ourselves to be individuals.     
 
 
 
