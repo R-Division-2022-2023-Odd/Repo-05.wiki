@@ -1590,8 +1590,8 @@ table.MsoTableGrid
 
 <p class=MsoNormal>Design a semiautomatic device which acts as a interactive
 toy for kids above the age of 5 years<a name="_Hlk123111641">. The machine
-should be portable and interact with kids. The machine should entertain kids
-and help them to learn various things.it should be visually appealing and user
+is portable and interact with kids. The machine entertains kids
+and helps them to learn various things.It should be visually appealing and user
 friendly.<o:p></o:p></a></p>
 
 <p class=MsoNormal><span style='mso-bookmark:_Hlk123111641'>Constrains <o:p></o:p></span></p>
@@ -2385,11 +2385,11 @@ table.MsoTableGrid
 <p class=MsoNormal>Problem definition version 1.2<o:p></o:p></p>
 
 <p class=MsoNormal>Design a semiautomatic device which acts as a interactive
-toy for kids above the age of 5 years. The machine should be portable and
-interact with kids. The machine should entertain kids and help them to learn
-various things.it should be visually appealing and user friendly. The budget
+toy for kids above the age of 5 years. The machine is portable and
+interact with kids. The machine entertains kids and helps them to learn
+various things.It should be visually appealing and user friendly. The budget
 should not exceed 3000rs. The height of the machine should not be more than 30
-cm. it should not have more than one compartment. It should not be heavy .
+cm. It should not have more than one compartment. It should not be heavy .
 there should be no lose of items during transportation. Should operate in the
 range of 50 meters.<o:p></o:p></p>
 
@@ -2421,16 +2421,16 @@ S no | Functions
 <p class=MsoNormal>Problem definition version 1.3<o:p></o:p></p>
 
 <p class=MsoNormal>Design a semiautomatic device which acts as a interactive
-toy for kids above the age of 5 years. The machine should be portable and
-interact with kids. The machine should entertain kids and help them to learn
-various things.it should be visually appealing and user friendly. The budget
+toy for kids above the age of 5 years. The machine is portable and
+interact with kids. The machine entertains kids and helps them to learn
+various things.It should be visually appealing and user friendly. The budget
 should not exceed 3000rs. The height of the machine should not be more than 30
-cm. it should not have more than one compartment. It should not be heavy. there
+cm. it should not have more than one compartment. It should not be heavy. There
 should be no loss of items during transportation. Should operate in the range
 of 50 meters. It should play music to entertain kids. Connect to Bluetooth and Wi-Fi.
 It can pair with mobile phone. The machine can <span
 style='mso-spacerun:yes'> </span>access to google. It can <span
-style='mso-spacerun:yes'> </span>indicate on and off bi colour LED . The movement
+style='mso-spacerun:yes'> </span>indicate on and off through bi colour LED . The movement
 of the machine can be remote controlled through mobile.The input is recieved by voice command through phone (which is connected to bluetooth).The output is given through speakers. The machine has
 mechanical opening of compartment.<o:p></o:p></p>
 
