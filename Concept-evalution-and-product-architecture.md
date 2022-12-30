@@ -1,7 +1,9 @@
 **Justifications for score given **
 
 ![ss 1](https://user-images.githubusercontent.com/120176673/210028751-9430a31d-fddd-4202-9101-e582e1a7b7b3.png)
+
 ![ss2](https://user-images.githubusercontent.com/120176673/210028760-e59b7aeb-8916-4fc1-ada7-a7d77ee426cd.png)
+
 ![ss3](https://user-images.githubusercontent.com/120176673/210028775-20caf963-c11c-4547-8e6c-ffcc96e8ad41.png)
 
 
