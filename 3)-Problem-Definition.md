@@ -8,22 +8,22 @@ TEAM NUMBER-5 |   |   |   |   |  
   |   |   |   |   |   |  
   | Questions | Answers | Objective | Function | Constraint |  
 1 | Should the toy be automatic or semi automatic? | semi automatic | Yes |   |   |  
-2 | toy should be portable or not? | portable | yes |   |   |  
-3 | what should be the weight of the toy? | lesser the better |   |   | Yes |  
-4 | what should be the height of the toy? | less than 30cm |   |   | Yes |  
-5 | toy sholud be clean and hyginenic? | yes | Yes |   |   |  
+2 | Toy should be portable or not? | portable | yes |   |   |  
+3 | What should be the weight of the toy? | lesser the better |   |   | Yes |  
+4 | What should be the height of the toy? | less than 30cm |   |   | Yes |  
+5 | Toy sholud be clean and hyginenic? | yes | Yes |   |   |  
 6 | It should be able to do multiple tasks? | yes, it can | Yes |   |   |  
-7 | cost of toy (budget)? | less than 3000rs |   |   | Yes |  
-8 | should the toy be user friendly? | yes | Yes |   |   |  
-9 | does it show indications |yes  |   | Yes |   |  
-10 | what distance toy should work? | mid-range |   |   | Yes |  
-11 | toy should be interactive? | Yes |   | Yes |   |  
+7 | Cost of toy (budget)? | less than 3000rs |   |   | Yes |  
+8 | Should the toy be user friendly? | yes | Yes |   |   |  
+9 | Does it show indications |yes  |   | Yes |   |  
+10 | What distance toy should work? | mid-range |   |   | Yes |  
+11 | Toy should be interactive? | Yes |   | Yes |   |  
 12 | Should provide transportaion of small things | Yes |   | Yes |   |  
-13 | what should be the number of compartsment? | 1 compartsment |   |   | Yes |  
- 14 | what is the mechanism? | mechanical opening and closing of compartment |   | Yes |   |  
+13 | What should be the number of compartsment? | 1 compartsment |   |   | Yes |  
+ 14 | What is the mechanism? | mechanical opening and closing of compartment |   | Yes |   |  
  15 | What kind of materials are used? | strong materials should be used (foam board and acrylic sheet)| Yes |   |   |  
-16 | toy should pair with mobile? | yes |   | Yes |   |  
- 17 | toy should entertain the kid? | yes | Yes |   |   |  
+16 | Toy should pair with mobile? | yes |   | Yes |   |  
+ 17 | Toy should entertain the kid? | yes | Yes |   |   |  
   |   |   |   |   |   |  
 
 <!--EndFragment-->
