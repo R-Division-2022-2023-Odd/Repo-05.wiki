@@ -34,7 +34,7 @@ TEAM NUMBER-5 |   |   |   |   |  
 
 
 Problem definition 
-Design a semiautomatic device which acts as a interactive toy for kids above the age of 5 years. The machine should be able to interact with kids.
+Design a semiautomatic device which acts as a interactive toy for kids above the age of 5 years. The machine should interact with kids.
 
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1590,7 +1590,7 @@ table.MsoTableGrid
 
 <p class=MsoNormal>Design a semiautomatic device which acts as a interactive
 toy for kids above the age of 5 years<a name="_Hlk123111641">. The machine
-is portable and interact with kids. The machine entertains kids
+is portable and interacts with kids. The machine entertains kids
 and helps them to learn various things.It should be visually appealing and user
 friendly.<o:p></o:p></a></p>
 
