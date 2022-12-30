@@ -1,9 +1,6 @@
 **Justifications for score given **
 
 
-![Screenshot 2022-12-30 074701](https://user-images.githubusercontent.com/120176673/210027952-b6103415-1859-4ad8-9d3b-550f592bae38.png)
-![ss new part 2](https://user-images.githubusercontent.com/120176673/210027972-f630b742-a3e9-439c-8d75-05491b8570fe.png)
-
 
 Selected Design
 Wi-Fi Talking Robot
