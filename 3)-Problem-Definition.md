@@ -19,14 +19,11 @@ TEAM NUMBER-5 |   |   |   |   |  
 10 | what distance toy should work? | mid-range |   |   | Yes |  
 11 | toy should be interactive? | Yes |   | Yes |   |  
 12 | Should provide transportaion of small things | Yes |   | Yes |   |  
-13 | what should be the number of compartsment? | 2 compartsment |   |   | Yes |  
- 14 | four motors are used to perform which function? | movement |   | Yes |   |  
-15| toy should connect for which access | google |   | Yes |   |  
-16 | What kind of materials are used? | strong materials should be used | Yes |   |   |  
-17 | toy should pair with mobile? | yes |   | Yes |   |  
-18 | It is used for which purpose | Help kids to learn about various things | Yes |   |   |    
-19 | it should improve which skill of the kid? | Motor skill | Yes |   |   |  
-20 | toy should entertain the kid? | yes | Yes |   |   |  
+13 | what should be the number of compartsment? | 1 compartsment |   |   | Yes |  
+ 14 | what is the mechanism? | mechanical opening and closing of compartment |   | Yes |   |  
+ 15 | What kind of materials are used? | strong materials should be used (foam board and acrylic sheet)| Yes |   |   |  
+16 | toy should pair with mobile? | yes |   | Yes |   |  
+ 17 | toy should entertain the kid? | yes | Yes |   |   |  
   |   |   |   |   |   |  
 
 <!--EndFragment-->
