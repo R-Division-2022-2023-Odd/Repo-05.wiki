@@ -15,7 +15,7 @@ TEAM NUMBER-5 |   |   |   |   |  
 6 | It should be able to do multiple tasks? | yes, it can | Yes |   |   |  
 7 | cost of toy (budget)? | less than 3000rs |   |   | Yes |  
 8 | should the toy be user friendly? | yes | Yes |   |   |  
-9 | what other features are expected? | it should have indicators for switch on and off, Troubleshooting System etc. |   | Yes |   |  
+9 | does it show indications |yes  |   | Yes |   |  
 10 | what distance toy should work? | mid-range |   |   | Yes |  
 11 | toy should be interactive? | Yes |   | Yes |   |  
 12 | Should provide transportaion of small things | Yes |   | Yes |   |  
