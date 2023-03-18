@@ -858,3 +858,26 @@ Design 1
 
 ![1672331029499](https://user-images.githubusercontent.com/120176673/209982165-6b6c6037-d6e5-443a-a44f-5c80e41beb22.jpg)
 Mechanism used link------->https://youtube.com/watch?v=p9Vf0iJaF1s&feature=shares
+
+
+
+Design 2
+
+![1672331029486](https://user-images.githubusercontent.com/120176673/209982335-2180573d-9e13-462a-a0de-f0f96972f9b0.jpg)
+Mechanism used link------>https://youtube.com/watch?v=kh252HOZrqc&feature=shares
+
+
+
+Design 3
+
+![1672331029472](https://user-images.githubusercontent.com/120176673/209982529-2ee68af2-daf2-403c-852a-c2614c34595e.jpg)
+Mechanism used link------->https://youtube.com/watch?v=8gg9g0fgx94&feature=shares
+
+
+
+
+Design 4
+
+
+![1672331029459](https://user-images.githubusercontent.com/120176673/209982735-8b66cc80-1e7b-484c-86c4-c87645f1acf1.jpg)
+Mechanism used link------->https://youtube.com/watch?v=QHr38WRYuyg&feature=shares
