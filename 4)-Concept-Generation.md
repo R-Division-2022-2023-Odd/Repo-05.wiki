@@ -851,3 +851,10 @@ Functions----
 ![screenshot2](https://user-images.githubusercontent.com/120176700/209846265-aa62101b-3b2d-45a9-b687-4890bd1179a7.png)
 
 
+
+
+Design 1
+
+
+![1672331029499](https://user-images.githubusercontent.com/120176673/209982165-6b6c6037-d6e5-443a-a44f-5c80e41beb22.jpg)
+Mechanism used link------->https://youtube.com/watch?v=p9Vf0iJaF1s&feature=shares
