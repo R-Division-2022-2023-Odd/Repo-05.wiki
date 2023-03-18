@@ -57,3 +57,16 @@ Link arm 3
 
 ![WhatsApp Image 2023-01-23 at 4 07 48 PM](https://user-images.githubusercontent.com/120176673/214020024-a40dc937-ef4e-4f74-ae91-8647d97ed671.jpeg)
 
+
+
+ 1. (Speaker connection)
+
+![speaker connection](https://user-images.githubusercontent.com/120176700/213924324-8782522e-f6bf-47d8-b9e4-1816556de955.jpg)
+
+                                                           2. (Motor Connection)
+
+![Motor connection](https://user-images.githubusercontent.com/120176700/213924380-6504e298-41a6-4023-83e3-bc83743d8057.jpg)
+
+                                                           3.(Servo Motor Connection)
+![Screenshot (187)](https://user-images.githubusercontent.com/120176700/215727350-a790489e-5187-465d-8490-034253a28478.png)
+
