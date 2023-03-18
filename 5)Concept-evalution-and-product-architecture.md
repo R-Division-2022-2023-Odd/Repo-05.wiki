@@ -1,4 +1,4 @@
-**Justifications for score given **
+**Justifications for score given**
 
 ![ss 1](https://user-images.githubusercontent.com/120176673/210028751-9430a31d-fddd-4202-9101-e582e1a7b7b3.png)
 
