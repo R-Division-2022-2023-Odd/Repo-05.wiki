@@ -70,3 +70,8 @@ Link arm 3
                                                            3.(Servo Motor Connection)
 ![Screenshot (187)](https://user-images.githubusercontent.com/120176700/215727350-a790489e-5187-465d-8490-034253a28478.png)
 
+
+**Flowchart**
+
+![image](https://user-images.githubusercontent.com/120176685/215727495-b0b48381-6648-4d2f-b389-31dbe7285e6c.png)
+
