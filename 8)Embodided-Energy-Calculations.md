@@ -3,5 +3,5 @@
 
 
 Total Embodied Energy= 1666.0955MJ
-![Screenshot (151)](https://user-images.githubusercontent.com/120176685/226118973-9b96c947-eb5f-432d-a9db-42ac84556aa4.png)
+![Screenshot (151)](https://user-images.githubusercontent.com/120176685/226119254-b3e53373-f268-4479-89e4-01b3191b02cc.png)
 Total Embodied Energy=1600.5MJ
