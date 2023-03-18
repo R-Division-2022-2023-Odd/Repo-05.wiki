@@ -1632,14 +1632,22 @@ Wi-Fi Talking Robot**
 
 
 
-Mechanism--------> Concealed Hinges Mechanism.
-Link------>https://youtube.com/watch?v=kh252HOZrqc&feature=shares
+Mechanism--------> Double Door Mechanism(the rocker create a parallelogram mechanism and the cranks makes the lids to open synchronicaly).
+Link------>https://youtube.com/watch?v=N395Mxotd2M&feature=shares
 
 
 
 
 
-![1672331029511](https://user-images.githubusercontent.com/120176673/209981830-fb3e32eb-0109-4fcc-bca9-79cda162c4ae.jpg)
+![WhatsApp Image 2023-01-23 at 4 06 27 PM](https://user-images.githubusercontent.com/120176673/226101835-3548105c-0a03-43c2-b117-f8468af9811b.jpeg)
+
+
+
+
+
+
+
+![WhatsApp Image 2023-01-23 at 4 07 48 PM](https://user-images.githubusercontent.com/120176673/226101865-941a5602-47a4-4e68-b256-6bebeb944ded.jpeg)
 
 
 **Funtion Clustring**
