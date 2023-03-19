@@ -842,7 +842,7 @@ Functions----
 
 **4.2)Function tree**
 
-![Screenshot 3](https://user-images.githubusercontent.com/120176700/209847616-4a701498-dbeb-43ba-abd9-11943c2eefa9.png)
+![Screenshot12 (226)](https://user-images.githubusercontent.com/120176700/226151458-c6363e06-4540-45c1-a425-3251ff4d014c.png)
 
 
 **4.3)Morphological Chart**
