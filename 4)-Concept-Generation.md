@@ -791,7 +791,7 @@ table.MsoTableGrid
 Sl no | Functions from user perspective | Functions from designer perspective
 -- | -- | --
 1 | Indication | On and off   using switch and screen display.
-2 | movement | It can be   achieved by motor and wheels by connecting to Wi-Fi
+2 | movement | It can be   achieved by motor and wheels by connecting to Bluetooth 
 3 | Interaction | With the   help of google assistance this is achieved by Bluetooth
 4 | commanding | Command is   received on phone and output is through the device speaker
 5 | storage | Compartments   is mounted on the device which stores items without any loss of items
